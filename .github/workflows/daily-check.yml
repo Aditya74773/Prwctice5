@@ -3,9 +3,11 @@ name: Daily Health Check
 on:
   schedule:
     - cron: '0 0 * * *'
+  workflow_dispatch:
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Daily CI health check complete"
+      - name: Daily Check
+        run: echo "Daily CI health check complete"
